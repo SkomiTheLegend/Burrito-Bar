@@ -1,0 +1,206 @@
+@media screen and (max-width: 1650px) {
+    .carousel-caption h5 {
+        font-size: 40px;
+    }
+
+    .carousel-caption p {
+        font-size: 20px;
+        width: 80%;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .navbar img {
+        max-height: 90px;
+    }
+
+    .navbar {
+        height: 90px;
+    }
+
+    body {
+        padding-top: 60px;
+    }
+
+    .intro-title {
+        font-size: 38px;
+    }
+
+    .footer-logo-img {
+        height: 70%;
+    }
+
+    .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .footer-social-box {
+        margin-top: 10px !important;
+    }
+
+    .footer-logo,
+    .footer-social,
+    .footer-contact,
+    .footer-hours {
+        flex: 0 0 45%;
+    }
+
+    .footer-logo {
+        order: 1;
+    }
+
+    .footer-social {
+        order: 2;
+    }
+
+    .footer-contact {
+        order: 3;
+    }
+
+    .footer-hours {
+        order: 4;
+    }
+
+    .footer-line {
+        order: 5;
+    }
+
+    .footer-copy-box {
+        order: 6;
+    }
+}
+
+@media screen and (max-width: 995px) {
+    .carousel button > span {
+        width: 32px;
+        height: 32px;
+    }
+
+    .carousel-caption h5 {
+        font-size: 34px;
+    }
+
+    .carousel-caption p {
+        font-size: 19px;
+        width: 100%;
+    }
+
+    .carousel-caption p > a {
+        font-size: 19.5px;
+    }
+
+    h2 {
+        font-size: 35px;
+    }
+
+    .accordion-header > button {
+        font-size: 21px;
+    }
+
+    .faq-text {
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width: 769px) {
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-main-box {
+        gap: 30px;
+    }
+
+    .footer-logo,
+    .footer-social,
+    .footer-contact,
+    .footer-hours {
+        flex: 1 1 100%;
+    }
+
+    .footer-line {
+        width: 100%;
+    }
+}
+
+
+/*FIX: g-5 na <= 576 cini da sajt puca, nastaje belina, zato ga treba ukloniti*/
+@media (max-width: 576px) {
+    .row.g-5 {
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+
+    .row.g-5 > [class*="col-"] {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+}
+
+@media (max-width: 459px) {  
+    .how-heading {
+        font-size: 19.5px;
+    }    
+
+    .ingredient-text {
+        font-size: 18px !important;
+    }
+
+    .number-circle {
+        width: 30px;
+        height: 30px;
+    }
+
+    .accordion-header > button {
+        font-size: 19.5px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+     .carousel-caption h5 {
+        font-size: 28px;
+    }
+
+    .carousel-caption p {
+        font-size: 18px;
+    }
+
+    .carousel-caption p > a {
+        font-size: 18px;
+    }
+
+    .footer-logo-img {
+        height: 50%;
+    }
+
+    .footer-title {
+        font-size: 24px;
+    }
+
+    .footer-text {
+        font-size: 18px;
+    }
+
+    .footer-link {
+        font-size: 26px;
+    }
+
+    .footer-copy {
+        font-size: 17px;
+    }
+
+    .modal-meals-title {
+        font-size: 26px;
+    }
+
+    .story-title {
+        font-size: 28px;
+    }
+
+    .story-text {
+        font-size: 19px;
+    }
+}

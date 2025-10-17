@@ -1,0 +1,348 @@
+/******* GLOBAL SETTINGS  *******/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Sofia Sans", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+}
+
+h2 {
+    font-size: 40px;
+    font-weight: 600;
+}
+
+p {
+    color: #333;
+}
+
+
+/******* NAVBAR  *******/
+nav {
+    height: 10vh;
+    background-color: #F1E2B3;
+}
+
+nav a img {
+    width: 60%;
+}
+
+ul.navbar-nav li.nav-item.active a.nav-link {
+  color: #C74B00;
+}
+
+.navbar-nav .nav-link {
+    font-size: 25px;
+    color: #2D2D2D;
+}
+
+.navbar-collapse {
+    background-color: #F1E2B3;
+}
+
+/******* HERO SECTION  *******/
+.carousel-item img {
+    height: 100vh;
+    min-height: 500px;
+    object-fit: cover;
+}
+
+.carousel-item::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.carousel-caption {
+    bottom: 30%;
+}
+
+.carousel-caption h5 {
+    font-size: 60px;
+}
+
+.carousel-caption p {
+    font-size: 22px;
+    color: #FFF;
+    width: 60%;
+    margin: 5px auto;
+}
+
+.carousel-caption p > a {
+    font-size: 21px;
+}
+
+.container > h1 {
+    font-weight: 700;
+}
+
+.carousel button > span {
+    width: 56px;
+    height: 56px;
+}
+
+
+/******* SECTION HOW IT WORKS *******/
+#section-how-it-works {
+    padding: 150px 0;
+}
+
+#section-how-it-works .container > h2 {
+    margin: 50px 0 100px 0;
+}
+
+.number-circle {
+    background-color: #ccc;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.box-item > div > div > p {
+    font-size: 21px;
+}
+
+.gap-120 {
+    gap: 120px;
+}
+
+/******* SECTION MEALS *******/
+#section-meals {
+   padding: 100px 0;
+   background-color: #F9F9F9; 
+}
+
+.meal-title {
+    font-size: 24px;
+}
+
+.meals-badge1 {
+    background-color: #0077B6;
+}
+
+.meals-badge2 {
+    background-color: #E85D04;
+}
+
+.meals-badge3 {
+    background-color: #40916C;
+}
+
+/******* SECTION FAQ  *******/
+#section-faq {
+    padding: 150px 0;
+}
+
+.faq-title {
+    font-size: 23px;
+}
+
+.faq-text {
+    font-size: 18px;
+}
+
+.accordion-button:focus {
+    box-shadow: none; 
+    outline: none;
+}
+
+
+/******* SECTION FOOTER  *******/
+.footer {
+    padding-top: 30px;
+    background-color: #F1E2B3;
+}
+
+.footer-logo-img {
+    height: 40%;
+}
+
+.footer-title {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.footer-text {
+    font-size: 19px;
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+.footer-link {
+    font-size: 30px;
+    color: green;
+}
+
+.footer-copy {
+    font-size: 20px;
+}
+
+
+/******* SECTION INTRO  *******/
+.section-intro {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('../img/intro-section.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    height: 80vh;
+    object-fit: cover;
+}
+
+.intro-title {
+    font-size: 50px;
+}
+
+.intro-text {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/******* SECTION OUR STORY  *******/
+#section-our-story {
+    padding: 120px 0;
+}
+
+.story-title {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.story-text {
+    font-size: 21px;
+    line-height: 1.6;
+}
+
+.mb-100 {
+    margin-bottom: 100px;
+}
+
+.gx-100 {
+  --bs-gutter-x: 100px;
+}
+
+
+/******* SECTION OUR TEAM  *******/
+
+#section-our-team {
+    padding-bottom: 150px;
+}
+
+.card-img-top {
+    width: 100%;
+    aspect-ratio: 6 / 7;
+    object-fit: cover;
+}
+
+
+/******* SECTION GALLERY  *******/
+
+.section-gallery {
+    padding: 150px 0;
+}
+
+.gallery-item {
+    overflow: hidden;
+}
+
+.gallery-img {
+    transition: all 0.5s;
+}
+
+.gallery-img:hover {
+    transform: scale(1.25);
+}
+
+
+/******* SECTION CONTACT  *******/
+.section-contact {
+    padding: 150px 0;
+}
+
+.form-control {
+    font-family: "Sofia Sans", sans-serif;
+}
+
+
+input.form-control, textarea.form-control {
+    font-size: 20px;
+}
+
+textarea {
+    resize: none;
+}
+
+input[type="submit"] {
+    background-color: #FFB000;
+    border: none;
+    width: 50%;
+    font-size: 20px;
+    border-radius: 5px;
+    padding: 5px 0;
+    align-self: center;
+}
+
+.map {
+    width: 100%;
+    height: 50vh;
+}
+
+.map > iframe{
+    width: 100%;
+    height: 100%;
+}
+
+/******* SECTION AUTHOR  *******/
+.section-author {
+    padding: 150px 0;
+}
+
+.author-text {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.author-text > a:link,
+.author-text > a:visited {
+    color: #40916C;
+    transition: all 0.3s;
+}
+
+.author-text > a:hover,
+.author-text > a:active {
+    color: #C74B00;
+}
+
+
+/******* STYLES FOR MODAL WINDOWS (MEALS SECTION)  *******/
+
+.modal-meals-title {
+    font-size: 30px;
+}
+
+.modal-meals-meal {
+    font-size: 19px;
+}
+
+.modal-meals-text {
+    font-size: 16px;
+}
